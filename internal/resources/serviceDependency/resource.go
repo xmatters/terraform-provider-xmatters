@@ -81,7 +81,7 @@ func (r *ServiceDependencyResource) Create(ctx context.Context, req resource.Cre
 		if errors.As(err, &xmErr) && xmErr.Code == 409 {
 			resp.Diagnostics.AddError(
 				"xMatters ServiceDependency already exists.",
-				fmt.Sprintf("Remove the serviceDependancy from the Terraform State and Import.\nxMatters API Error: %d - %s.\n  %s", xmErr.Code, xmErr.Reason, xmErr.Message),
+				fmt.Sprintf("Remove the serviceDependency from the Terraform State and Import.\nxMatters API Error: %d - %s.\n  %s", xmErr.Code, xmErr.Reason, xmErr.Message),
 			)
 			return
 		}

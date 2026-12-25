@@ -81,10 +81,10 @@ resource "xmatters_device" "advanced_device" {
 
 - `default_device` (Boolean) If 'true', the device can receive notifications when the user has no other active devices. Available values are: true, false.
 - `delay` (Number) The number of minutes to wait for a response on this device before contacting the next device.
-- `email_address` (String) The email address of the device. Required when the 'device_Type' is EMAIL. For example. someone@example.com
+- `email_address` (String) The email address of the device. Required when the 'device_Type' is EMAIL. For example: someone@example.com
 - `external_key` (String) Unique identifier of a resource in an external system.
 - `externally_owned` (Boolean) Whether the object is managed by an external system. Available options are: true, false. Default value is true.
-- `phone_number` (String) Phone number associated with the device. Required when the 'device_Type' is TEXT_PAGER, TEXT_PHONE, VOICE, VOICE_IVR. Voice/SMS phone numbers must be in in E.164 format, and include the + sign and country code. For example: +441632960577
+- `phone_number` (String) Phone number associated with the device. Required when the 'device_Type' is TEXT_PAGER, TEXT_PHONE, VOICE, VOICE_IVR. Voice/SMS phone numbers must be in E.164 format, and include the + sign and country code. For example: +441632960577
 - `pin` (String) The PIN code of the pager. Required when the 'device_Type' is TEXT_PAGER.
 - `status` (String) Status of the device in xMatters. Available options are: ACTIVE, INACTIVE. Default is ACTIVE.
 - `two_way_device` (Boolean) Required when the 'device_Type' is TEXT_PAGER. If 'true', the pager is able to send and receive messages. If 'false', the pager is only able to receive messages.
